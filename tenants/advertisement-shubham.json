@@ -1,0 +1,13 @@
+{
+  "id": "advertisement-shubham",
+  "displayName": "Advertisement with Shubham",
+  "greeting": "Welcome to Advertisement with Shubham! Reply 1 for Our Services, 2 for Support.",
+  "logoUrl": "",
+  "phoneNumberId": "1501419659724081",
+  "accessTokenEnv": "SHUBHAM_BOT_WA_TOKEN",
+  "catalog": [
+    { "sku": "WEBSITE", "name": "Website Development", "priceKes": 9000 },
+    { "sku": "ADVERTISEMENT", "name": "Advertisement Services", "priceKes": 3000 },
+    { "sku": "WHATSAPP_BOT", "name": "WhatsApp Bot Setup", "priceKes": 8000 }
+  ]
+}
